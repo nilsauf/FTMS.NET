@@ -1,4 +1,5 @@
 workflow: GitHubFlow/v1
-branches:
-  main:
-    label: 'alpha'
+calculation:
+  branches:
+    main:
+      label: 'alpha'
